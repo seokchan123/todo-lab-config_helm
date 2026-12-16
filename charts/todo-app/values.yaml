@@ -34,7 +34,7 @@ containerPort: 3000
 
 env:
   SQLITE_DB_LOCATION: /data/todo.db     # POSTGRES_HOST 가 없으면 SQLite 사용
-  AI_CLASSIFY_ENABLED: "false"          # AI 인증(Gemini · Claude 키 Secret 등)을 연결하기 전까지 AI 에이전트 끔
+  AI_CLASSIFY_ENABLED: "true"           # todo-ai-secret 의 Gemini API 키가 있으면 AI 에이전트 활성화
 
 probe:
   path: /api/greeting

@@ -2,4 +2,4 @@
 environment: dev
 
 image:
-  tag: "8c4095e3f08b7ebb0e39ab75675a0740bc0c0a42" # 승격 PR 이 커밋 SHA 로 교체 (이 한 줄만 바뀜)
+  tag: "a6295512f327d84c2f13813eb57a003614b0132c" # 승격 PR 이 커밋 SHA 로 교체 (이 한 줄만 바뀜)

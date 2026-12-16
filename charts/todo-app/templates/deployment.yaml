@@ -31,6 +31,24 @@ spec:
             - name: {{ $name }}
               value: {{ $value | toString | quote }}
             {{- end }}
+            - name: GOOGLE_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: todo-ai-secret
+                  key: GOOGLE_API_KEY
+                  optional: true
+            - name: ANTHROPIC_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: todo-ai-secret
+                  key: ANTHROPIC_API_KEY
+                  optional: true
+            - name: AI_MODEL
+              valueFrom:
+                secretKeyRef:
+                  name: todo-ai-secret
+                  key: AI_MODEL
+                  optional: true
           readinessProbe:
             httpGet:
               path: {{ .Values.probe.path }}
